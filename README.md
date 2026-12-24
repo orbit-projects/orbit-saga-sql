@@ -7,7 +7,10 @@ This alpha package supports Python 3.11 through 3.14; SQL adapter compatibility 
 validated separately for each database provider.
 
 ```bash
-python -m pip install orbit-saga orbit-saga-sql orbit-sql orbit-sql-sqlite
+# Run from the Orbit workspace root after checking out these sibling repositories.
+python -m pip install \
+  -e ./orbit-saga -e ./orbit-saga-sql \
+  -e ./orbit-data -e ./orbit-sql -e ./orbit-sql-sqlite
 ```
 
 ```python
