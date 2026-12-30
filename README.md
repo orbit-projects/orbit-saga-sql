@@ -3,15 +3,9 @@
 `orbit-saga-sql` implements the `orbit-saga` persistence contract over the provider-neutral
 `orbit-sql` API. It supports the SQL adapters chosen by the application, including SQLite,
 PostgreSQL, and MySQL, without importing vendor SDKs.
-This alpha package supports Python 3.11 through 3.14; SQL adapter compatibility is documented and
-validated separately for each database provider.
-
-```bash
-# Run from the Orbit workspace root after checking out these sibling repositories.
-python -m pip install \
-  -e ./orbit-saga -e ./orbit-saga-sql \
-  -e ./orbit-data -e ./orbit-sql -e ./orbit-sql-sqlite
-```
+The alpha API supports Python 3.11 through 3.14. Install this adapter and its Orbit dependencies
+from the Python package sources configured for your application. Provider compatibility is
+documented and validated separately for each database service.
 
 ```python
 from orbit_saga_sql import SQLSagaStore
